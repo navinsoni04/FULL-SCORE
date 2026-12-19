@@ -1,0 +1,5 @@
+# Plain static site: a single self-contained HTML page, no framework or dependencies.
+# The build copies the page into `dist/` as index.html so it is served at the site root.
+[build]
+  command = "mkdir -p dist && cp 'Sunday Mock Tracker.html' dist/index.html"
+  publish = "dist"
